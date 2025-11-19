@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smartphone Store | Home</title>
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Poppins, sans-serif;
+}
+
+body {
+    background: #000;
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    position: fixed;
+    width: 100%;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(6px);
+    top: 0;
+    z-index: 200;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #00eaff;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    font-size: 24px;
+    border: none;
+    color: white;
+}
+
+
+.hero {
+    margin-top: 120px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+    flex-wrap: wrap;
+}
+
+.hero-content {
+    max-width: 520px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    opacity: 0.8;
+}
+
+.cta {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 34px;
+    background: #00eaff;
+    color: #000;
+    border-radius: 40px;
+    font-size: 18px;
+    transition: 0.4s;
+}
+
+.cta:hover {
+    transform: scale(1.1);
+}
+
+.hero-image img {
+    width: 340px;
+    animation: float 3s infinite ease-in-out;
+}
+
+
+.features {
+    margin: 40px auto;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.feature-card {
+    background: #111;
+    padding: 15px 30px;
+    border-radius: 30px;
+    border: 1px solid #00eaff;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: scale(1.1);
+}
+
+
+footer {
+    text-align: center;
+    padding: 20px;
+    opacity: 0.6;
+    font-size: 14px;
+}
+
+.fade-in {
+    animation: fade 2s ease forwards;
+    opacity: 0;
+}
+
+@keyframes fade {
+    to { opacity: 1; }
+}
+
+.slide-in {
+    animation: slide 1.6s ease forwards;
+    opacity: 0;
+}
+
+@keyframes slide {
+    from { transform: translateX(80px); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes float {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+}
+
+
+@media (max-width: 768px) {
+
+    .navbar ul {
+        display: none;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-image img {
+        width: 260px;
+        margin-top: 20px;
+    }
+}
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">📱 SmartStore</div>
+
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="assets/Product_listing_page.html">Shop</a></li>
+                <li><a href="#">Offers</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+            <button class="menu-btn">☰</button>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content fade-in">
+            <h1>Upgrade to the Future</h1>
+            <p>Find the latest flagship smartphones at unbeatable prices. Trusted brands. Secure shopping.</p>
+            <a href="assets/Product_listing_page.html" class="cta">Browse Products</a>
+        </div>
+
+        <div class="hero-image slide-in">
+            <img src="assets/iphone16pro.png" alt="Smartphone">
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="feature-card">
+            ⭐ Free Delivery
+        </div>
+        <div class="feature-card">
+            🔄 7-Day Return Policy
+        </div>
+        <div class="feature-card">
+            🛡️ 1-Year Warranty
+        </div>
+    </section>
+
+    <footer>
+        © 2025 SmartStore. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
